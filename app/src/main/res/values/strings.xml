@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Busuu App</string>
+
+    <!-- Navigation and General -->
+    <string name="back">Back</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="loading">Loading</string>
+    <string name="search">Search</string>
+
+    <!-- Countries Screen -->
+    <string name="countries_title">Countries</string>
+    <string name="search_countries_hint">Search countries...</string>
+    <string name="no_countries_found">No countries found</string>
+    <string name="try_adjusting_search">Try adjusting your search query</string>
+    <string name="network_error_no_cache">Network error and no cached data available: %1$s</string>
+    <string name="failed_to_load_countries">Failed to load countries: %1$s</string>
+    <string name="search_failed">Search failed: %1$s</string>
+
+    <!-- Country Details Screen -->
+    <string name="country_details_title">Country Details</string>
+    <string name="failed_to_load_country">Failed to load country: %1$s</string>
+
+    <!-- Country Information Labels -->
+    <string name="label_name">Name</string>
+    <string name="label_capital">Capital</string>
+    <string name="label_region">Region</string>
+    <string name="label_subregion">Subregion</string>
+    <string name="label_population">Population</string>
+    <string name="label_area">Area</string>
+    <string name="label_currency">Currency</string>
+    <string name="label_alpha2_code">Alpha-2 Code</string>
+    <string name="label_alpha3_code">Alpha-3 Code</string>
+
+    <!-- Section Titles -->
+    <string name="section_basic_information">Basic Information</string>
+    <string name="section_country_codes">Country Codes</string>
+    <string name="section_languages">Languages</string>
+    <string name="section_currencies">Currencies</string>
+
+    <!-- Formatted Strings -->
+    <string name="capital_format">Capital: %1$s</string>
+    <string name="population_format">Population: %1$s</string>
+    <string name="area_format">%1$s km²</string>
+
+    <!-- Content Descriptions -->
+    <string name="flag_description">%1$s flag</string>
+    <string name="no_flag_available">No flag available</string>
+
+    <!-- Error Messages -->
+    <string name="error_prefix">Error: %1$s</string>
+</resources>

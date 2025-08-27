@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">App Pays</string>
+
+    <!-- Navigation and General -->
+    <string name="back">Retour</string>
+    <string name="retry">Réessayer</string>
+    <string name="refresh">Actualiser</string>
+    <string name="loading">Chargement</string>
+    <string name="search">Rechercher</string>
+
+    <!-- Countries Screen -->
+    <string name="countries_title">Pays</string>
+    <string name="search_countries_hint">Rechercher des pays...</string>
+    <string name="no_countries_found">Aucun pays trouvé</string>
+    <string name="try_adjusting_search">Essayez d\'ajuster votre recherche</string>
+    <string name="network_error_no_cache">Erreur réseau et aucune donnée en cache : %1$s</string>
+    <string name="failed_to_load_countries">Échec du chargement des pays : %1$s</string>
+    <string name="search_failed">Recherche échouée : %1$s</string>
+
+    <!-- Country Details Screen -->
+    <string name="country_details_title">Détails du Pays</string>
+    <string name="failed_to_load_country">Échec du chargement du pays : %1$s</string>
+
+    <!-- Country Information Labels -->
+    <string name="label_name">Nom</string>
+    <string name="label_capital">Capitale</string>
+    <string name="label_region">Région</string>
+    <string name="label_subregion">Sous-région</string>
+    <string name="label_population">Population</string>
+    <string name="label_area">Superficie</string>
+    <string name="label_currency">Devise</string>
+    <string name="label_alpha2_code">Code Alpha-2</string>
+    <string name="label_alpha3_code">Code Alpha-3</string>
+
+    <!-- Section Titles -->
+    <string name="section_basic_information">Informations de Base</string>
+    <string name="section_country_codes">Codes de Pays</string>
+    <string name="section_languages">Langues</string>
+    <string name="section_currencies">Devises</string>
+
+    <!-- Formatted Strings -->
+    <string name="capital_format">Capitale : %1$s</string>
+    <string name="population_format">Population : %1$s</string>
+    <string name="area_format">%1$s km²</string>
+
+    <!-- Content Descriptions -->
+    <string name="flag_description">Drapeau de %1$s</string>
+    <string name="no_flag_available">Aucun drapeau disponible</string>
+
+    <!-- Error Messages -->
+    <string name="error_prefix">Erreur : %1$s</string>
+</resources>

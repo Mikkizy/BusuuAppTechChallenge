@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">App de Países</string>
+
+    <!-- Navigation and General -->
+    <string name="back">Atrás</string>
+    <string name="retry">Reintentar</string>
+    <string name="refresh">Actualizar</string>
+    <string name="loading">Cargando</string>
+    <string name="search">Buscar</string>
+
+    <!-- Countries Screen -->
+    <string name="countries_title">Países</string>
+    <string name="search_countries_hint">Buscar países...</string>
+    <string name="no_countries_found">No se encontraron países</string>
+    <string name="try_adjusting_search">Intenta ajustar tu búsqueda</string>
+    <string name="network_error_no_cache">Error de red y no hay datos en caché: %1$s</string>
+    <string name="failed_to_load_countries">Error al cargar países: %1$s</string>
+    <string name="search_failed">Búsqueda fallida: %1$s</string>
+
+    <!-- Country Details Screen -->
+    <string name="country_details_title">Detalles del País</string>
+    <string name="failed_to_load_country">Error al cargar país: %1$s</string>
+
+    <!-- Country Information Labels -->
+    <string name="label_name">Nombre</string>
+    <string name="label_capital">Capital</string>
+    <string name="label_region">Región</string>
+    <string name="label_subregion">Subregión</string>
+    <string name="label_population">Población</string>
+    <string name="label_area">Área</string>
+    <string name="label_currency">Moneda</string>
+    <string name="label_alpha2_code">Código Alpha-2</string>
+    <string name="label_alpha3_code">Código Alpha-3</string>
+
+    <!-- Section Titles -->
+    <string name="section_basic_information">Información Básica</string>
+    <string name="section_country_codes">Códigos de País</string>
+    <string name="section_languages">Idiomas</string>
+    <string name="section_currencies">Monedas</string>
+
+    <!-- Formatted Strings -->
+    <string name="capital_format">Capital: %1$s</string>
+    <string name="population_format">Población: %1$s</string>
+    <string name="area_format">%1$s km²</string>
+
+    <!-- Content Descriptions -->
+    <string name="flag_description">Bandera de %1$s</string>
+    <string name="no_flag_available">No hay bandera disponible</string>
+
+    <!-- Error Messages -->
+    <string name="error_prefix">Error: %1$s</string>
+</resources>
