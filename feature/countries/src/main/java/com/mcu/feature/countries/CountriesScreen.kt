@@ -30,10 +30,14 @@ import java.util.*
 @Composable
 fun CountriesScreen(
     onCountryClick: (String) -> Unit,
-    viewModel: CountriesViewModel = hiltViewModel()
+    uiState: CountriesUiState,
+    searchQuery: String,
+    onRefresh: () -> Unit,
+    onSearchQueryChanged: (String) -> Unit,
+    onRetryClicked: () -> Unit
 ) {
-    val uiState by viewModel.uiState.collectAsState()
-    val searchQuery by viewModel.searchQuery.collectAsState()
+//    val uiState by viewModel.uiState.collectAsState()
+//    val searchQuery by viewModel.searchQuery.collectAsState()
 
     Column(
         modifier = Modifier
@@ -51,7 +55,7 @@ fun CountriesScreen(
                 )
             },
             actions = {
-                IconButton(onClick = { viewModel.onRefresh() }) {
+                IconButton(onClick = { onRefresh() }) {
                     Icon(
                         imageVector = Icons.Default.Refresh,
                         contentDescription = "Refresh"
@@ -65,7 +69,7 @@ fun CountriesScreen(
         // Search Bar
         OutlinedTextField(
             value = searchQuery,
-            onValueChange = viewModel::onSearchQueryChanged,
+            onValueChange = onSearchQueryChanged,
             placeholder = { Text("Search countries...") },
             leadingIcon = {
                 Icon(
@@ -92,7 +96,7 @@ fun CountriesScreen(
             uiState.error != null && uiState.countries.isEmpty() -> {
                 ErrorContent(
                     error = uiState.error ?: "Unknown error",
-                    onRetry = viewModel::onRetryClicked
+                    onRetry = onRetryClicked
                 )
             }
             uiState.countries.isEmpty() -> {

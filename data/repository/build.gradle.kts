@@ -59,4 +59,6 @@ dependencies {
 
     implementation(libs.kotlinx.coroutines.android)
     testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.mockk)
+    testImplementation(kotlin("test"))
 }

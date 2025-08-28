@@ -28,12 +28,12 @@ import java.util.*
 fun CountryDetailsScreen(
     countryCode: String,
     onBackClick: () -> Unit,
-    viewModel: CountryDetailsViewModel = hiltViewModel()
+    uiState: CountryDetailsUiState,
+    loadCountry: (String) -> Unit,
+    onRetryClicked: (String) -> Unit,
 ) {
-    val uiState by viewModel.uiState.collectAsState()
-
     LaunchedEffect(countryCode) {
-        viewModel.loadCountry(countryCode)
+        loadCountry(countryCode)
     }
 
     Column(
@@ -73,7 +73,7 @@ fun CountryDetailsScreen(
             uiState.error != null -> {
                 ErrorContent(
                     error = uiState.error ?: "Unknown Error",
-                    onRetry = { viewModel.onRetryClicked(countryCode) }
+                    onRetry = { onRetryClicked(countryCode) }
                 )
             }
             uiState.country != null -> {

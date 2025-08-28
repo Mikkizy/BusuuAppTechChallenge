@@ -55,7 +55,7 @@ class CountriesViewModel @Inject constructor(
     }
 
     private fun loadCountries() {
-        Log.d("CountriesViewModel", "Loading all countries")
+        //Log.d("CountriesViewModel", "Loading all countries")
         repository.getAllCountries().onEach { resource ->
             when (resource) {
                 is Resource.Loading -> {
@@ -65,7 +65,7 @@ class CountriesViewModel @Inject constructor(
                     )
                 }
                 is Resource.Success -> {
-                    Log.d("CountriesViewModel", "Countries loaded successfully: ${resource.data?.size ?: 0} countries")
+                    //Log.d("CountriesViewModel", "Countries loaded successfully: ${resource.data?.size ?: 0} countries")
                     _uiState.value = _uiState.value.copy(
                         countries = resource.data ?: emptyList(),
                         isLoading = false,
